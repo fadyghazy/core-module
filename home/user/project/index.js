@@ -208,7 +208,6 @@ const zlib = require('zlib');
 // get absolute paths of the source and destination 
 const sourcePath = path.resolve('home/data.txt');
 const destinationPath = path.resolve('home/data.txt.gz');
-
 // create a readable stream to read data from source file
 const readStream = fs.createReadStream(sourcePath);
 
